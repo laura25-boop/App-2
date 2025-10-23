@@ -6,38 +6,38 @@ export default function PerfilScreen() {
     <ScrollView contentContainerStyle={styles.container}>
       <View style={styles.card}>
         <Image
-          source={require("../assets/1.jpg")}
+          source={require("../assets/imagen.jpeg")}
           style={styles.profileImage}
         />
-        <Text style={styles.name}>Brandon Morales</Text>
-        <Text style={styles.subtitle}>Desarrollador Frontend | Estudiante SENA</Text>
+        <Text style={styles.name}>Valentina Galindo</Text>
+        <Text style={styles.subtitle}>Desarrolladora Frontend | Estudiante SENA</Text>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>👨‍💻 Sobre mí</Text>
+          <Text style={styles.sectionTitle}>Sobre mí</Text>
           <Text style={styles.text}>
-            Soy un apasionado por la tecnología y el desarrollo de software. Me gusta aprender nuevas herramientas y crear aplicaciones móviles y web que solucionen problemas reales.
+            Me apaciona la tecnología y el desarrollo de software. Me gusta crear aplicaciones móviles y web que solucionen problemas reales.
           </Text>
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>🎓 Educación</Text>
-          <Text style={styles.text}>📘 Tecnólogo en Análisis y Desarrollo de Software - SENA</Text>
-          <Text style={styles.text}>💡 Formación en React, React Native, JavaScript, y bases de datos.</Text>
+          <Text style={styles.sectionTitle}>Educación</Text>
+          <Text style={styles.text}>Tecnica en programacion y Tecnóloga en Análisis y Desarrollo de Software - SENA</Text>
+          <Text style={styles.text}>Formación en React, React Native, JavaScript, y bases de datos.</Text>
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>⚙️ Habilidades</Text>
+          <Text style={styles.sectionTitle}>Habilidades</Text>
           <Text style={styles.text}>• React Native</Text>
           <Text style={styles.text}>• JavaScript / TypeScript</Text>
           <Text style={styles.text}>• HTML / CSS</Text>
           <Text style={styles.text}>• Node.js / Express</Text>
-          <Text style={styles.text}>• SQL y NoSQL</Text>
+          
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>📫 Contacto</Text>
-          <Text style={styles.text}>📧 brandon@example.com</Text>
-          <Text style={styles.text}>🌐 github.com/brandonmorales</Text>
+          <Text style={styles.sectionTitle}>Contacto</Text>
+          <Text style={styles.text}>lauragalindosena123@gmail.com</Text>
+          <Text style={styles.text}>github.com/laura25-boop</Text>
         </View>
       </View>
     </ScrollView>
@@ -76,7 +76,7 @@ const styles = StyleSheet.create({
   },
   subtitle: {
     fontSize: 16,
-    color: "#777",
+    color: "#e0d3f1ff",
     marginBottom: 20,
   },
   section: {
@@ -86,7 +86,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: "600",
-    color: "#3949AB",
+    color: "#ecd1deff",
     marginBottom: 5,
   },
   text: {
